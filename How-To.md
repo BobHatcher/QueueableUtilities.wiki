@@ -1,6 +1,4 @@
-This is a very simple pattern for Queueables in Salesforce derived from my StackExchange question [here](https://salesforce.stackexchange.com/questions/188774/chaining-queueables-clarification-practical-usage), answered by sfdcfox.
-
-Please see the StackExchange answer for sfdcfox's explanation of how the `QueueableUtilities` work.
+Using this pattern, you can easily create a Queueable that is invoked very easily.
 
 The idea is that your code will maintain a few things per object:
 * ObjectTrigger
@@ -32,3 +30,7 @@ These utilities make "peeling off" a Queueable very easy. You would simply need 
     atq.fire();
 
 This package also includes some other items such as test code and error handling which is left over from my actual implementation, you can retain or scrap that.
+
+## There's Lots Of Code Here. What do I *Really* Need?
+
+If you want to get straight to the point all you need is the `MyQueueable` class, then implement an extension according to the pattern indicated above. The other code is provided in the interest of a complete example.
