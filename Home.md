@@ -18,6 +18,7 @@ To Extend MyQueueable you should create a class patterned on the example `Accoun
 * Public static final String fields for your instructions.
 * An override method for the ClassName - this is helpful for debugging.
 * An override method for execute().
+* Recommended, but not required, a constructor that takes a String and a List and calls addInstruction(String,List) for you (`public MyConstructor(String instruction, List<sObject> records) {}`)
 
 ### Usage
 
